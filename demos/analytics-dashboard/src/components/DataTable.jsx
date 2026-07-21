@@ -123,6 +123,7 @@ export default function DataTable({
           }}
         >
           <button
+            aria-label="First page"
             onClick={() => setTablePage(0)}
             disabled={tablePage === 0}
             style={{
@@ -138,6 +139,7 @@ export default function DataTable({
             «
           </button>
           <button
+            aria-label="Previous page"
             onClick={() => setTablePage((p) => p - 1)}
             disabled={tablePage === 0}
             style={{
@@ -156,6 +158,7 @@ export default function DataTable({
             Page {tablePage + 1} of {totalPages}
           </span>
           <button
+            aria-label="Next page"
             onClick={() => setTablePage((p) => p + 1)}
             disabled={tablePage === totalPages - 1}
             style={{
@@ -171,6 +174,7 @@ export default function DataTable({
             ›
           </button>
           <button
+            aria-label="Last page"
             onClick={() => setTablePage(totalPages - 1)}
             disabled={tablePage === totalPages - 1}
             style={{
