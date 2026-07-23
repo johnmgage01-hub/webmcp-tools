@@ -125,6 +125,8 @@ export default function DataTable({
           <button
             onClick={() => setTablePage(0)}
             disabled={tablePage === 0}
+            aria-label="First page"
+            title="First page"
             style={{
               padding: "4px 8px",
               cursor: tablePage === 0 ? "default" : "pointer",
@@ -140,6 +142,8 @@ export default function DataTable({
           <button
             onClick={() => setTablePage((p) => p - 1)}
             disabled={tablePage === 0}
+            aria-label="Previous page"
+            title="Previous page"
             style={{
               padding: "4px 8px",
               cursor: tablePage === 0 ? "default" : "pointer",
@@ -158,6 +162,8 @@ export default function DataTable({
           <button
             onClick={() => setTablePage((p) => p + 1)}
             disabled={tablePage === totalPages - 1}
+            aria-label="Next page"
+            title="Next page"
             style={{
               padding: "4px 8px",
               cursor: tablePage === totalPages - 1 ? "default" : "pointer",
@@ -173,6 +179,8 @@ export default function DataTable({
           <button
             onClick={() => setTablePage(totalPages - 1)}
             disabled={tablePage === totalPages - 1}
+            aria-label="Last page"
+            title="Last page"
             style={{
               padding: "4px 8px",
               cursor: tablePage === totalPages - 1 ? "default" : "pointer",
